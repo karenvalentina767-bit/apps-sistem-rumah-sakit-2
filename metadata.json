@@ -1,0 +1,5 @@
+{
+  "name": "SIMRS Smart Coordinator",
+  "description": "An AI-powered Hospital Registration Coordinator focusing on efficient demographic data collection and data privacy compliance (SDP).",
+  "requestFramePermissions": []
+}
